@@ -23,9 +23,11 @@ tiles:
  * F = Free
  * H = Hole
  * R = River
- * A = Armory
+ * S = river Start
+ * E = river End
  * M = Medbay
- * E = Exit
+ * A = Armory
+ * e = Exit
 
 walls:
  * | = vertical two-way
