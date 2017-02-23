@@ -1,6 +1,8 @@
+# format version 1
+
 --------------------------------------
 
-version
+1
 
 size_x size_y
 
