@@ -11,8 +11,7 @@
 
 # class Connection
  * flag local / flag remote
- * pipe - used if local
- * socket - used if remote
+ * socket
 
 # class Host
  * connections to players
